@@ -27,5 +27,3 @@ streamlit run app.py
 ```bash
 python train.py
 ```
-python train.py
-```
