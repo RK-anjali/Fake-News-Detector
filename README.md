@@ -1,6 +1,4 @@
 # Fake-News-Detector
-A Machine Learning Fake News Detector with a Streamlit web dashboard.
-
 A beginner-friendly Machine Learning project that checks news headline or article is **REAL** or **FAKE** .
 
 ## Project Files Explained
