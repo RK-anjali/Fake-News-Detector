@@ -24,10 +24,6 @@ pip install -r requirements.txt
 ```bash
 streamlit run app.py
 ```
-*(Optional)* If you want to retrain the models on new CSV datasets:
-```bash
-python train.py
-```
 ```bash
 python train.py
 ```
