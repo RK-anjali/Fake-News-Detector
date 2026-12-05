@@ -8,7 +8,7 @@ A beginner-friendly Machine Learning project that checks news headline or articl
 * **`bg.jpg`** — Background image used in the web dashboard.
 * **`*.pkl` files** — Pre-trained models (`vectorizer.pkl`, `logistic_model.pkl`, `tree_model.pkl`, `gradient_model.pkl`) so you can run the app directly without retraining.
 * **`requirements.txt`** — List of required Python libraries.
-
+  
 ## How to Use This Project
 ### 1) Download or Clone the Repository
 ```bash
