@@ -10,7 +10,6 @@ A beginner-friendly Machine Learning project that checks news headline or articl
 * **`requirements.txt`** — List of required Python libraries.
 
 ## How to Use This Project
-
 ### 1) Download or Clone the Repository
 ```bash
 git clone https://github.com
