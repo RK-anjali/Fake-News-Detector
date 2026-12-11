@@ -26,7 +26,7 @@ A Machine Learning web application built with **Python** and **Streamlit** that 
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   https://github.com/anjalisaini7296-alt/Fake-News-Detector.git
    cd your-repo-name
    ```
 
