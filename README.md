@@ -1,29 +1,47 @@
-# Fake-News-Detector
-A beginner-friendly Machine Learning project that checks news headline or article is **REAL** or **FAKE** .
+# Fake News Detection 
 
-## Project Files Explained
-* **`train.py`** — Cleans the datasets, trains 3 Machine Learning models (Logistic Regression, Decision Tree, Gradient Descent), and saves them as `.pkl` files.
-* **`app.py`** — Runs the Streamlit Web Dashboard.
-* **`main.py`** — Runs the Fake News Detector in the terminal.
-* **`bg.jpg`** — Background image used in the web dashboard.
-* **`*.pkl` files** — Pre-trained models (`vectorizer.pkl`, `logistic_model.pkl`, `tree_model.pkl`, `gradient_model.pkl`) so you can run the app directly without retraining.
-* **`requirements.txt`** — List of required Python libraries.
-  
-## How to Use This Project
-### 1) Download or Clone the Repository
-```bash
-git clone https://github.com
-cd Fake-News-Detector
-```
-### 2) Install Required Libraries
-```bash
-pip install -r requirements.txt
-```
-### 3): Run the Web Dashboard 
-*(Since `.pkl` model files are already included, you can run the app directly!)*
-```bash
-streamlit run app.py
-```
-```bash
-python train.py
-```
+A Machine Learning web application built with **Python** and **Streamlit** that classifies news articles as **Real** or **Fake** using Natural Language Processing (NLP) and TF-IDF vectorization.
+
+## Features
+* **Text Preprocessing:** Cleans raw news text by removing special characters, punctuation, and converting text to lowercase.
+* **TF-IDF Vectorization:** Converts text data into numerical features for machine learning models.
+* **Multiple ML Models:** Trained and evaluated using **Logistic Regression**, **SGD Classifier**, and **Decision Tree Classifier**.
+* **Interactive Web App:** User-friendly Streamlit interface (`app.py`) to test any news headline or article in real time.
+
+##  Tech Stack
+* **Language:** Python
+* **Libraries:** `pandas`, `scikit-learn`, `matplotlib`, `joblib`, `streamlit`
+
+##  Project Structure
+```text
+├── train.ipynb           # Model training, evaluation, and graphs (Confusion Matrix & ROC-AUC)
+├── main.py               # Prediction script for testing
+├── app.py                # Streamlit web application
+├── model.pkl             # Saved trained ML model
+├── vectorizer.pkl        # Saved TF-IDF vectorizer
+├── requirements.txt      # Project dependencies
+└── README.md             # Project documentation
+
+##  How to Run Locally
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com
+   cd your-repo-name
+   ```
+
+2. **Install required libraries:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Run the Streamlit app:**
+   ```bash
+   streamlit run app.py
+   ```
+   
+## Model Evaluation
+The models were evaluated using:
+* **Accuracy Score & Cross-Validation**
+* **Classification Report** (Precision, Recall, F1-Score)
+* **Confusion Matrix & ROC-AUC Curve**
